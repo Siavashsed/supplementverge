@@ -725,5 +725,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Citrulline Malate Beats Arginine for Nitric Oxide, and the Label Math Shows Why",
+    "slug": "citrulline-malate-vs-arginine",
+    "meta_description": "Citrulline malate vs arginine: a sports scientist reads the trials and explains which nitric oxide supplement raises levels, what dose works, and who should skip it.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/13534603/pexels-photo-13534603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "ods.od.nih.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA's 2022 NMN Ruling Exposed the Supplement Industry's Weakest Spot",
+    "slug": "fda-2022-nmn-supplement-ruling",
+    "meta_description": "In 2022 the FDA said NMN may not be a legal supplement. Here's what the trials show, how the industry reacted, and what to do with your bottle.",
+    "date": "February 17, 2022",
+    "date_iso": "2022-02-17",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/3850763/pexels-photo-3850763.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "science.org",
+      "nature.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
