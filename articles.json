@@ -780,5 +780,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Zinc and Iron for Athletes: Test First, Supplement Second",
+    "slug": "zinc-iron-athletes-test-first",
+    "meta_description": "Zinc and iron for athletes: when supplements fix real deficits, and when they quietly cause GI misery, copper loss and wasted money. Test before you buy.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Ryan Ellis",
+    "image": "https://images.pexels.com/photos/31587561/pexels-photo-31587561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ods.od.nih.gov",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
