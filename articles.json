@@ -833,5 +833,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pre-Workout Works, But Only One Ingredient Earns the Credit",
+    "slug": "pre-workout-evidence-caffeine-does-work",
+    "meta_description": "Does pre-workout improve performance? A sports scientist reviews the trials: caffeine delivers, most of the rest of the tub doesn't. Here's the evidence.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Dr. Yara Saito",
+    "image": "https://images.pexels.com/photos/5327468/pexels-photo-5327468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jissn.biomedcentral.com",
+      "bjsm.bmj.com",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
