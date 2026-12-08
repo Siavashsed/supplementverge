@@ -851,5 +851,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Protein Timing Is Mostly Marketing, and Your Daily Total Proves It",
+    "slug": "protein-timing-vs-total-intake",
+    "meta_description": "Does protein timing matter? A sports scientist reads the trials: total daily intake wins, timing is a small bonus. Here's what to do.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/10432855/pexels-photo-10432855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jissn.biomedcentral.com",
+      "bjsm.bmj.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
