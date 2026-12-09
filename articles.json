@@ -868,5 +868,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "This Week's Top 7: Creatine Still Wins, Berberine Still Doesn't",
+    "slug": "weeks-top-7-supplements-december-2026",
+    "meta_description": "A skeptical ranked roundup of seven trending supplements for December 2026, scored on trial evidence, with who each one actually suits.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/3850731/pexels-photo-3850731.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jissn.biomedcentral.com",
+      "nejm.org",
+      "ods.od.nih.gov",
+      "nccih.nih.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Berberine Was Sold as Nature's Ozempic and the Science Said No",
+    "slug": "berberine-natures-ozempic-2024-retrospective",
+    "meta_description": "In 2024 berberine was marketed as a natural Ozempic. Here's what the trials show, how regulators reacted, and what the craze meant for supplements.",
+    "date": "May 11, 2024",
+    "date_iso": "2024-05-11",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/7615414/pexels-photo-7615414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nejm.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
