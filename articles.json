@@ -907,5 +907,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sleep Supplements Ranked by Evidence Put Melatonin Barely Ahead of Nothing",
+    "slug": "sleep-supplements-ranked-evidence",
+    "meta_description": "Sleep supplements ranked by evidence quality: what melatonin, magnesium, glycine and valerian actually do in trials, and which ones to skip.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/6941121/pexels-photo-6941121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "plos.org",
+      "jamanetwork.com",
+      "nih.gov",
+      "biomedcentral.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
