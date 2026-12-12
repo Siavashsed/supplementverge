@@ -944,5 +944,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Five Supplements Hold Up for Athletes. The Other Forty Don't",
+    "slug": "competitive-athlete-supplement-stack-evidence",
+    "meta_description": "A sports scientist's supplement stack for competitive athletes: what the evidence backs, what to test first, and what to drop from your cabinet.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/4720507/pexels-photo-4720507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "jissn.biomedcentral.com",
+      "sport.wetestyoursupplements.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
