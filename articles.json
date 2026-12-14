@@ -962,5 +962,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Supplement Label Hides the Truth in Plain Sight",
+    "slug": "read-supplement-label-quality-signals",
+    "meta_description": "Learn how to read a supplement label for real quality signals: doses, forms, proprietary blends, and third-party seals that actually mean something.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/161449/medical-tablets-pills-drug-161449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "biomedcentral.com",
+      "nsfsport.com",
+      "usp.org",
+      "ecfr.gov",
+      "nih.gov"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
