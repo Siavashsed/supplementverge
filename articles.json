@@ -1002,5 +1002,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Caffeine Dosing Research Backs 3 mg/kg, Not Your 300 mg Scoop",
+    "slug": "caffeine-dosing-performance-research",
+    "meta_description": "Caffeine dosing for performance: the trials support 3 to 6 mg per kg of bodyweight, about an hour before. Here's why the tub label gets it wrong.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/40673254/pexels-photo-40673254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "jissn.biomedcentral.com",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Just Admitted Supplement Law Is Broken, and Athletes Should Care",
+    "slug": "fda-2019-supplement-reform-announcement",
+    "meta_description": "In February 2019 the FDA promised its biggest supplement overhaul in 25 years. Here's what was said, who reacted, and what athletes should do now.",
+    "date": "March 11, 2019",
+    "date_iso": "2019-03-11",
+    "author": "Dr. James Holloway",
+    "image": "",
+    "outbound_links": [
+      "fda.gov",
+      "jamanetwork.com",
+      "nsfsport.com",
+      "informed-sport.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
