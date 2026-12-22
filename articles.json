@@ -1062,5 +1062,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Light Sweater? Your $1.50 Electrolyte Stick Is Mostly Expensive Salt",
+    "slug": "electrolyte-drinks-if-you-dont-sweat",
+    "meta_description": "Do electrolyte drinks help if you're not a heavy sweater? Usually not. Here's what the trials show, when they do help, and a simple sweat test.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/7787202/pexels-photo-7787202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
