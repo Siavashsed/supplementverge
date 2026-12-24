@@ -1079,5 +1079,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Skip the Pre-Race Caffeine Detox. 40 Cyclists Show Why",
+    "slug": "caffeine-tolerance-cycle-off-before-competition",
+    "meta_description": "Caffeine tolerance is real, but cycling off before competition rarely pays. What the trials show, and what to do on race week instead.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Dr. Yara Saito",
+    "image": "https://images.pexels.com/photos/18688556/pexels-photo-18688556.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "jissn.biomedcentral.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Five Deaths, One Red Yeast Pill, and a Two-Month Silence",
+    "slug": "kobayashi-beni-koji-recall-2024",
+    "meta_description": "Kobayashi's 2024 beni-koji recall linked a cholesterol supplement to kidney damage. What we know, what we don't, and what to check.",
+    "date": "April 11, 2024",
+    "date_iso": "2024-04-11",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/7157618/pexels-photo-7157618.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "mhlw.go.jp",
+      "pubmed.ncbi.nlm.nih.gov",
+      "eur-lex.europa.eu",
+      "caa.go.jp"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
