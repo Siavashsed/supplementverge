@@ -1118,5 +1118,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That 1,000 mg Sodium Stick Probably Isn't for Your Workout",
+    "slug": "do-you-need-electrolyte-supplements",
+    "meta_description": "Do you need electrolyte supplements? Usually not under an hour. Here's how sweat loss and sodium decide when they're worth paying for.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Supplement Verge Editorial",
+    "image": "https://images.pexels.com/photos/8728535/pexels-photo-8728535.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "drinklmnt.com",
+      "who.int",
+      "fda.gov",
+      "doi.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "nuunlife.com"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
