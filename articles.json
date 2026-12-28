@@ -1161,5 +1161,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Probiotics Might Save Your Training Week, but Only Certain Strains",
+    "slug": "do-probiotics-help-athletes-strains",
+    "meta_description": "Do probiotics help athletes? Some strains may cut colds or gut trouble. Many have no good evidence. Here's how to tell them apart.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/8539228/pexels-photo-8539228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cochranelibrary.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "doi.org",
+      "ods.od.nih.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
