@@ -1180,5 +1180,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Tired Runner? Test Your Ferritin Before You Swallow Iron",
+    "slug": "iron-deficiency-endurance-athletes-testing",
+    "meta_description": "Iron deficiency in endurance athletes: which blood tests to order, what ferritin numbers mean, and when a supplement is worth taking.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/38693175/pexels-photo-38693175.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "who.int",
+      "ods.od.nih.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
