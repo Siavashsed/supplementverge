@@ -1198,5 +1198,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Fat Burners Mostly Sell You Caffeine at a Steep Markup",
+    "slug": "do-fat-burners-work-evidence",
+    "meta_description": "Do fat burners work? Barely. A sports scientist checks the evidence on caffeine, green tea, carnitine and yohimbine, plus the safety risks.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Dr. Yara Saito",
+    "image": "https://images.pexels.com/photos/15038477/pexels-photo-15038477.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "ods.od.nih.gov",
+      "efsa.europa.eu",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
