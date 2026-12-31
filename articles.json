@@ -1217,5 +1217,50 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Contaminated Supplements Can Get You Banned, Whatever the Label Says",
+    "slug": "contaminated-supplements-athletes-lower-risk",
+    "meta_description": "Contaminated supplements can end a season. How athletes can lower the risk of banned substances with batch testing, records and fewer products.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Ryan Ellis",
+    "image": "https://images.pexels.com/photos/3850738/pexels-photo-3850738.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "wada-ama.org",
+      "jamanetwork.com",
+      "nsfsport.com",
+      "sport.wetestyoutrust.com",
+      "bscg.org",
+      "globaldro.com",
+      "usada.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "390,000 Adults Later, Your Multivitamin Didn't Buy Extra Years",
+    "slug": "2024-multivitamin-study-mortality-verdict",
+    "meta_description": "The 2024 multivitamin study tracked 390,124 adults and found no longer life. Here's what it means for the bottle in your cupboard.",
+    "date": "September 15, 2024",
+    "date_iso": "2024-09-15",
+    "author": "Dr. James Holloway",
+    "image": "https://images.pexels.com/photos/8844577/pexels-photo-8844577.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jamanetwork.com",
+      "crnusa.org",
+      "fda.gov",
+      "ajcn.nutrition.org",
+      "uspreventiveservicestaskforce.org",
+      "ods.od.nih.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
