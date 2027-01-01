@@ -1262,5 +1262,27 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Pre-Workout Works, Mostly Because of One Cheap Ingredient",
+    "slug": "does-pre-workout-improve-performance-evidence",
+    "meta_description": "Does pre-workout improve performance? Yes, modestly, and caffeine does most of the acute work. What the trials show and what you're overpaying for.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Dr. Aki Maeda",
+    "image": "https://images.pexels.com/photos/10754974/pexels-photo-10754974.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mdpi.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "jissn.biomedcentral.com",
+      "ods.od.nih.gov",
+      "fda.gov",
+      "nsfsport.com",
+      "sport.wetestyoutrust.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
